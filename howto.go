@@ -49,7 +49,7 @@ var howtoSections = []HowtoSection{
 		"- Authorized testing only; written permission required.",
 		"- Inputs are text configs, logs, or synthetic lab samples.",
 	}},
-	{Title: "v1.1 CLI WORKFLOW", Lines: []string{
+	{Title: "CLI WORKFLOW", Lines: []string{
 		"--score FILE   rate how detectable a sample config is (0..100 + grade),",
 		"               a hunting/triage aid — louder configs score higher.",
 		"--yara         export YARA-like text-detection rules from the marker",

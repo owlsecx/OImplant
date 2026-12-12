@@ -88,7 +88,7 @@ func runSelfTest() int {
 	check("stripANSI removes colour", stripANSI(col("hi", CY)) == "hi")
 	check("visw counts runes", visw("abc") == 3)
 
-	// v1.1: profile scoring.
+	// Profile scoring.
 	loud := map[string]string{"sleep": "2", "protocol": "http"}
 	quiet := map[string]string{"sleep": "600", "jitter": "40", "killdate": "2025-01-01", "working_hours": "9-17", "protocol": "https"}
 	sLoud, gLoud, nLoud := profileScore(loud)
@@ -98,13 +98,13 @@ func runSelfTest() int {
 	check("profileScore lists contributing factors", len(nLoud) > 0)
 	check("atoiLoose parses '60s' → 60", func() bool { n, ok := atoiLoose("60s"); return ok && n == 60 }())
 
-	// v1.1: config diff.
+	// Config diff.
 	a := []Finding{{Fprint: "x"}, {Fprint: "y"}}
 	b := []Finding{{Fprint: "y"}, {Fprint: "z"}}
 	add, res := diffFindings(a, b)
 	check("diffFindings finds 1 new / 1 resolved", len(add) == 1 && len(res) == 1)
 
-	// v1.1: YARA-like export.
+	// YARA-like export.
 	y := generateYara()
 	check("generateYara emits rule blocks", strings.Contains(y, "rule ") && strings.Contains(y, "condition:"))
 

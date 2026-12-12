@@ -20,7 +20,7 @@ const TAGLINE = "Implant config builder/analyzer — sleep, kill-date, channels,
 
 const SUBLINE = "Sleep · Jitter · Kill-date · Working-hours · Channels · IOCs (benign, offline)"
 
-const VERSION = "2.2.0"
+const VERSION = "1.0"
 
 const AUTHOR = "khaled.s.haddad"
 

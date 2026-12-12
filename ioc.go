@@ -146,7 +146,7 @@ func countMarkers() int {
 }
 
 // ====================================================================
-//  v1.1 — profile scoring, config diff, detection-rule (YARA-like) export
+//  Profile scoring, config diff, detection-rule (YARA-like) export
 // ====================================================================
 
 func atoiLoose(s string) (int, bool) {
